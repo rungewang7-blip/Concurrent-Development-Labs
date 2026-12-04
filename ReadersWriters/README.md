@@ -33,8 +33,6 @@ each write three times).
 ## To Do
 
 - No known errors.
-- No official starter code was given; confirm with the lecturer that this
-  solution covers the task.
 
 ## Author
 

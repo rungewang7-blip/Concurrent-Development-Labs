@@ -18,19 +18,17 @@ Lab work for the Concurrent Development module.
 Each folder has a README (what it is and how to run it) and a DOCS.md (design
 notes and code documentation).
 
-> Note: Readers-writers was implemented from the class discussion; no official
-> starter code was provided.
+Readers-Writers is based on the class discussion on the readers-writers
+problem and writer starvation.
 
 ## Author
 Runge Wang (C00304516)
 
 ## License
-The repository includes an [MIT License](LICENSE). The implementation in
-[`Barrier/barrier.go`](Barrier/barrier.go) is licensed under GPL version 3 or
-later, based on Dr. Joseph Kehoe's template. See the
-[Barrier README](Barrier/README.md#license) and [GPLv3 text](Barrier/COPYING.GPLv3).
-The MIT license does not override the GPL terms for that file. Check individual
-files for any other applicable license notices.
+My own code is released under the [MIT License](LICENSE). Labs based on
+Dr Joseph Kehoe's GPL templates (Barrier, Reusable Barrier and Dining
+Philosophers) are released under GPL version 3 or later; see
+[COPYING.GPLv3](Barrier/COPYING.GPLv3). Each lab's README gives its license.
 
 ## GitHub
 

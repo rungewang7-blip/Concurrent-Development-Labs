@@ -40,10 +40,9 @@ Code documentation: see [DOCS.md](DOCS.md).
 
 ## License
 
-This Lab 4 implementation is distributed under the GNU General Public License
-version 3 or later. See the [GPLv3 license text](../Barrier/COPYING.GPLv3).
-Dr Joseph Kehoe is the author of the referenced lab template and lecture; the
-implementation in this directory is a new implementation.
+Released under the GNU General Public License version 3 or later, the same
+as the Barrier lab. See [COPYING.GPLv3](../Barrier/COPYING.GPLv3). The
+two-turnstile idea comes from Dr Joseph Kehoe's reusable barrier lecture.
 
 ## GitHub
 

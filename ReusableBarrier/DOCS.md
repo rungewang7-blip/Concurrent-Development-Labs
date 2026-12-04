@@ -6,7 +6,7 @@ The barrier uses an atomic counter and two turnstiles, each a channel with room 
 
 ## API documentation
 
-Generated with `go doc -all -u -cmd .` (run it in the folder to see the latest version).
+Output of `go doc -all -u -cmd .` run in the lab folder.
 
 ```text
 package main // import "reusablebarrier"

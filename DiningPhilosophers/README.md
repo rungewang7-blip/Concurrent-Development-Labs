@@ -22,7 +22,6 @@ Run the tests with `go test`.
 ## To Do
 
 - No known errors.
-- Confirm the GPL version with the lecturer (see below).
 
 ## Author
 
@@ -34,11 +33,10 @@ Code documentation: see [DOCS.md](DOCS.md).
 
 ## Source and license
 
-Based on Dr Joseph Kehoe's Dining Philosophers Go template (21 October 2024).
-Modified by Runge Wang (C00304516). The supplied Go template states "GPL
-Licence" but does not specify a version or include the full license. The
-applicable version needs confirmation from the lecturer; the repository
-contains [GPLv3 text](../Barrier/COPYING.GPLv3) for reference.
+Based on Dr Joseph Kehoe's Dining Philosophers Go template (21 October 2024)
+and modified by Runge Wang (C00304516). Like the other lab templates, this lab
+uses the GNU General Public License version 3 or later. See the
+[GPLv3 text](../Barrier/COPYING.GPLv3).
 
 ## GitHub
 

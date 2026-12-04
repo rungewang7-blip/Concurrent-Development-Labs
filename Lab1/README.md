@@ -18,9 +18,8 @@ go run ./mutual-exclusion
 The counter should finish at 100000. The order of A1 and B1 can vary, as can
 the order of A2 and B2.
 
-The supplied 2023 lecture asks for C/C++, a Makefile and Doxygen. The lecturer
-has confirmed that Go is accepted, so these examples use Go like the other labs.
-Code documentation is written as Go doc comments instead of Doxygen.
+The examples are written in Go, like the other labs. Code documentation is
+written as Go doc comments (see below).
 
 ## Requirements
 
@@ -49,7 +48,7 @@ Code documentation: see [DOCS.md](DOCS.md).
 
 Written by Runge Wang (C00304516). Licensed under the MIT License; see the
 repository [LICENSE](../LICENSE). The tasks come from Dr Joseph Kehoe's
-semaphore lecture; no template code was copied.
+semaphore lecture.
 
 ## GitHub
 

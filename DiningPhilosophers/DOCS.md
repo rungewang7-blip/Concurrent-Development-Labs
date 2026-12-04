@@ -6,7 +6,7 @@ Each fork is a channel with room for one token, so only one philosopher can hold
 
 ## API documentation
 
-Generated with `go doc -all -u -cmd .` (run it in the folder to see the latest version).
+Output of `go doc -all -u -cmd .` run in the lab folder.
 
 ```text
 package main // import "diningphilosophers"

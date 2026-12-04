@@ -6,7 +6,7 @@ A buffered channel is the shared buffer. The channel handles the locking: the pr
 
 ## API documentation
 
-Generated with `go doc -all -u -cmd .` (run it in the folder to see the latest version).
+Output of `go doc -all -u -cmd .` run in the lab folder.
 
 ```text
 package main // import "producerconsumer"

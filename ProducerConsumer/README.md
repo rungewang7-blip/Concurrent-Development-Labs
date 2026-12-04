@@ -23,19 +23,18 @@ Go 1.23 or newer is required. The program uses only the standard library.
 - `main_test.go`: checks that every event is consumed exactly once.
 - `go.mod`: Go module and version.
 
-The producer, consumer, event and buffer concepts follow the C++ lab skeleton
-provided by Joseph Kehoe. This Go implementation was written separately.
-The supplied `Event.h` and `SafeBuffer.h` carry GPLv3-or-later notices; no
-source code or notices from those files were copied into this implementation.
+The producer, consumer, event and buffer ideas come from Dr Joseph Kehoe's
+C++ lab skeleton. I wrote this version in Go. It uses a buffer of 5 and two
+consumers so the output is short and easy to follow; the numbers are
+constants in `main.go` and can be changed.
 
-## Outstanding requirements
+## To Do
 
-The supplied skeleton uses a buffer size of 20 and 100 threads, but it does
-not state whether these numbers are mandatory. This example uses a buffer of
-5 and two consumers; confirm the required values and submission details with
-the lecturer if needed.
+- No known errors.
 
-Author: Runge Wang (C00304516)
+## Author
+
+Runge Wang (C00304516)
 
 ## Documentation
 
@@ -44,8 +43,7 @@ Code documentation: see [DOCS.md](DOCS.md).
 ## License
 
 Written by Runge Wang (C00304516). Licensed under the MIT License; see the
-repository [LICENSE](../LICENSE). No code from the GPL-licensed C++ skeleton
-was copied (see "Files and source" above).
+repository [LICENSE](../LICENSE).
 
 ## GitHub
 

@@ -39,8 +39,8 @@ Code documentation: see [DOCS.md](DOCS.md).
 ## License
 
 Modified by Runge Wang (C00304516) from Dr Joseph Kehoe's `rendezvous.go`
-lab template. The supplied template does not state a license. My changes are
-licensed under the MIT License; see the repository [LICENSE](../LICENSE).
+lab template. My changes are released under the MIT License; see the
+repository [LICENSE](../LICENSE).
 
 ## GitHub
 

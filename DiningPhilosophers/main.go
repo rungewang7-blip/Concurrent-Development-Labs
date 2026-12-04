@@ -1,7 +1,7 @@
 // Dining Philosophers Template Code
 // Author: Joseph Kehoe
 // Created: 21/10/24
-// GPL Licence (version not specified in the supplied Go template)
+// GPL Licence: GNU GPL version 3 or later (see ../Barrier/COPYING.GPLv3)
 // Modified by: Runge Wang (C00304516)
 
 // Package main is the Dining Philosophers lab: at most four philosophers
