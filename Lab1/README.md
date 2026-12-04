@@ -18,9 +18,9 @@ go run ./mutual-exclusion
 The counter should finish at 100000. The order of A1 and B1 can vary, as can
 the order of A2 and B2.
 
-The supplied 2023 lecture asks for C/C++, a Makefile and Doxygen. These examples
-use Go, following the current preference discussed for the labs; whether the
-older submission instructions still apply needs to be checked with the lecturer.
+The supplied 2023 lecture asks for C/C++, a Makefile and Doxygen. The lecturer
+has confirmed that Go is accepted, so these examples use Go like the other labs.
+Code documentation is written as Go doc comments instead of Doxygen.
 
 ## Requirements
 
@@ -36,7 +36,6 @@ older submission instructions still apply needs to be checked with the lecturer.
 ## To Do
 
 - No known errors.
-- Confirm with the lecturer that Go is accepted instead of C/C++.
 
 ## Author
 
