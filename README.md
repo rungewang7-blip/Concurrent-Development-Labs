@@ -3,21 +3,23 @@
 Lab work for the Concurrent Development module.
 
 ## Contents
-- Barrier
-- Rendezvous
-- Joe's Labs / Essential Labs
-- Lab1
-- ReusableBarrier
-- Lab Task Checklist
-  - lab 1
-  - lab 2: concurrency essentials
-  - lab 3: simple barrier
-  - lab 4: reusable barrier
-  - lab 5: dining philosophers
-  - lab 6: producer consumer
-  - readers-writers
 
-> Note: Readers-writers is required. No starter code has been provided for this task.
+| Lab | Folder |
+| --- | --- |
+| Lab 1: Semaphores | [Lab1](Lab1) |
+| Lab 2: Go Concurrency Essentials | [Joe's Labs/Essential Labs](<Joe's Labs/Essential Labs>) |
+| Rendezvous | [Rendezvous](Rendezvous) |
+| Lab 3: Simple Barrier | [Barrier](Barrier) |
+| Lab 4: Reusable Barrier | [ReusableBarrier](ReusableBarrier) |
+| Lab 5: Dining Philosophers | [DiningPhilosophers](DiningPhilosophers) |
+| Lab 6: Producer-Consumer | [ProducerConsumer](ProducerConsumer) |
+| Readers-Writers | [ReadersWriters](ReadersWriters) |
+
+Each folder has a README (what it is and how to run it) and a DOCS.md (design
+notes and code documentation).
+
+> Note: Readers-writers was implemented from the class discussion; no official
+> starter code was provided.
 
 ## Author
 Runge Wang (C00304516)
