@@ -11,6 +11,22 @@ From this directory, run `go run .`. Each philosopher should print three
 `is eating` messages. The order may vary.
 
 The program uses the Go standard library and requires Go 1.23 or newer.
+Run the tests with `go test`.
+
+## Files
+
+- `main.go`: philosophers, forks and the four-seat limit.
+- `main_test.go`: checks that every philosopher eats three times.
+- `go.mod`: Go module and version.
+
+## To Do
+
+- No known errors.
+- Confirm the GPL version with the lecturer (see below).
+
+## Author
+
+Runge Wang (C00304516)
 
 ## Source and license
 

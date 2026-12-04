@@ -31,6 +31,14 @@ their final result. The order of output from concurrent tasks can vary.
 
 The examples are based on the materials provided by Dr Joseph Kehoe.
 
+## To Do
+
+- No known errors.
+
+## Author
+
+Runge Wang (C00304516)
+
 ## License and sources
 
 - `atomic.go`, `mutex.go`, `signalling.go` and `semaphore.go` are Dr Joseph

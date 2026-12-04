@@ -22,6 +22,24 @@ The supplied 2023 lecture asks for C/C++, a Makefile and Doxygen. These examples
 use Go, following the current preference discussed for the labs; whether the
 older submission instructions still apply needs to be checked with the lecturer.
 
+## Requirements
+
+- Go 1.23 or newer (see `go.mod`). Only the standard library is used.
+
+## Files
+
+- `signalling/main.go`: signalling example.
+- `rendezvous/main.go`: rendezvous example.
+- `mutual-exclusion/main.go`: mutual exclusion example.
+- `go.mod`: Go module and version.
+
+## To Do
+
+- No known errors.
+- Confirm with the lecturer that Go is accepted instead of C/C++.
+
+## Author
+
 Runge Wang (C00304516)
 
 ## License

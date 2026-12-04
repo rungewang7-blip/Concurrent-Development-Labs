@@ -16,7 +16,23 @@ Run the multi-round check with `go test`.
 The two-turnstile idea follows Dr Joseph Kehoe's reusable barrier lecture.
 The Go lab template also suggests replacing the mutex with an atomic counter.
 
-Author: Runge Wang (C00304516)
+## Requirements
+
+- Go 1.23 or newer (see `go.mod`). Only the standard library is used.
+
+## Files
+
+- `main.go`: the reusable barrier and the program that uses it.
+- `main_test.go`: checks the barrier over several rounds.
+- `go.mod`: Go module and version.
+
+## To Do
+
+- No known errors.
+
+## Author
+
+Runge Wang (C00304516)
 
 ## License
 

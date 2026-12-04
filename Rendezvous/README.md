@@ -1,37 +1,36 @@
-\# Rendezvous Lab
+# Rendezvous Lab
 
+This program implements a rendezvous using Go channels. All goroutines must
+finish Part A before any goroutine starts Part B.
 
+## Requirements
 
-This program implements a rendezvous using Go channels.
+- Go 1.27.1 or newer (see `go.mod`). Only the standard library is used.
 
-
-
-\## How to Run
-
-
+## How to Run
 
 Open a terminal in this directory and run:
 
-
-
+```sh
 go run rendezvous.go
+```
 
-
-
-\## Expected Result
-
-
+## Expected Result
 
 All goroutines complete Part A before any goroutine starts Part B.
 
+## Files
 
+- `rendezvous.go`: the rendezvous program.
+- `go.mod`: Go module and version.
 
-\## Author
+## To Do
 
+- No known errors.
 
+## Author
 
 Runge Wang (C00304516)
-
 
 ## License
 
