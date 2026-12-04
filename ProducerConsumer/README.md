@@ -36,3 +36,13 @@ not state whether these numbers are mandatory. This example uses a buffer of
 the lecturer if needed.
 
 Author: Runge Wang (C00304516)
+
+## License
+
+Written by Runge Wang (C00304516). Licensed under the MIT License; see the
+repository [LICENSE](../LICENSE). No code from the GPL-licensed C++ skeleton
+was copied (see "Files and source" above).
+
+## GitHub
+
+[Producer-Consumer lab folder](https://github.com/rungewang7-blip/Concurrent-Development-Labs/tree/main/ProducerConsumer)

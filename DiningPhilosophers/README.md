@@ -19,3 +19,7 @@ Modified by Runge Wang (C00304516). The supplied Go template states "GPL
 Licence" but does not specify a version or include the full license. The
 applicable version needs confirmation from the lecturer; the repository
 contains [GPLv3 text](../Barrier/COPYING.GPLv3) for reference.
+
+## GitHub
+
+[Dining Philosophers lab folder](https://github.com/rungewang7-blip/Concurrent-Development-Labs/tree/main/DiningPhilosophers)

@@ -24,3 +24,7 @@ This Lab 4 implementation is distributed under the GNU General Public License
 version 3 or later. See the [GPLv3 license text](../Barrier/COPYING.GPLv3).
 Dr Joseph Kehoe is the author of the referenced lab template and lecture; the
 implementation in this directory is a new implementation.
+
+## GitHub
+
+[Reusable Barrier lab folder](https://github.com/rungewang7-blip/Concurrent-Development-Labs/tree/main/ReusableBarrier)

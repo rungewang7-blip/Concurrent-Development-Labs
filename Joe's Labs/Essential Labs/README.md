@@ -30,3 +30,18 @@ as one package. The atomic and mutex examples should both print `10000` as
 their final result. The order of output from concurrent tasks can vary.
 
 The examples are based on the materials provided by Dr Joseph Kehoe.
+
+## License and sources
+
+- `atomic.go`, `mutex.go`, `signalling.go` and `semaphore.go` are Dr Joseph
+  Kehoe's lab examples. The supplied files do not state a license.
+- My change is the semaphore struct with `Init`, `Acquite` and `Release` in
+  `semaphore.go`. My changes are licensed under the MIT License; see the
+  repository [LICENSE](../../LICENSE).
+- `sem-ex.go` is the worker-pool example from the `golang.org/x/sync/semaphore`
+  package, copyright The Go Authors, under a BSD-style license
+  (https://cs.opensource.google/go/x/sync/+/master:LICENSE).
+
+## GitHub
+
+[Go Concurrency Essentials lab folder](https://github.com/rungewang7-blip/Concurrent-Development-Labs/tree/main/Joe%27s%20Labs/Essential%20Labs)

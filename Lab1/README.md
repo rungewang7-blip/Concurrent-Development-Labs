@@ -23,3 +23,13 @@ use Go, following the current preference discussed for the labs; whether the
 older submission instructions still apply needs to be checked with the lecturer.
 
 Runge Wang (C00304516)
+
+## License
+
+Written by Runge Wang (C00304516). Licensed under the MIT License; see the
+repository [LICENSE](../LICENSE). The tasks come from Dr Joseph Kehoe's
+semaphore lecture; no template code was copied.
+
+## GitHub
+
+[Lab 1 folder](https://github.com/rungewang7-blip/Concurrent-Development-Labs/tree/main/Lab1)

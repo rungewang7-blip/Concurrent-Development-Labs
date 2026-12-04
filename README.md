@@ -29,3 +29,7 @@ later, based on Dr. Joseph Kehoe's template. See the
 [Barrier README](Barrier/README.md#license) and [GPLv3 text](Barrier/COPYING.GPLv3).
 The MIT license does not override the GPL terms for that file. Check individual
 files for any other applicable license notices.
+
+## GitHub
+
+[Concurrent Development Labs repository](https://github.com/rungewang7-blip/Concurrent-Development-Labs)

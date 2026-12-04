@@ -39,3 +39,7 @@ licensed under the GNU General Public License version 3 or later. A copy of
 version 3 is included in [COPYING.GPLv3](COPYING.GPLv3). The repository's
 MIT license does not override the GPL terms applicable to `barrier.go`.
 
+
+## GitHub
+
+[Barrier lab folder](https://github.com/rungewang7-blip/Concurrent-Development-Labs/tree/main/Barrier)
