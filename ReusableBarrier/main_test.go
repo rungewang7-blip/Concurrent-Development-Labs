@@ -6,6 +6,7 @@ import (
 	"testing"
 )
 
+// TestBarrierAcrossRounds checks that nobody passes the barrier early.
 func TestBarrierAcrossRounds(t *testing.T) {
 	const workers = 5
 	const rounds = 500

@@ -1,3 +1,5 @@
+// Package main is the Reusable Barrier lab: two turnstiles let the same
+// barrier be used again in every round.
 package main
 
 import (
@@ -6,6 +8,7 @@ import (
 	"sync/atomic"
 )
 
+// barrier is a reusable barrier for total goroutines.
 // A buffered channel with one token acts as a turnstile.
 type barrier struct {
 	total      int32
@@ -14,6 +17,7 @@ type barrier struct {
 	turnstile2 chan bool
 }
 
+// newBarrier makes a barrier for total goroutines.
 func newBarrier(total int32) *barrier {
 	b := &barrier{
 		total:      total,
@@ -25,6 +29,8 @@ func newBarrier(total int32) *barrier {
 	return b
 }
 
+// wait blocks until all goroutines have arrived, then resets the barrier
+// so it can be used again.
 func (b *barrier) wait() {
 	if b.arrived.Add(1) == b.total {
 		<-b.turnstile2 // Close the second turnstile.
@@ -43,6 +49,7 @@ func (b *barrier) wait() {
 	b.turnstile2 <- true
 }
 
+// main runs five goroutines through the barrier for three rounds.
 func main() {
 	const workers = 5
 	const rounds = 3

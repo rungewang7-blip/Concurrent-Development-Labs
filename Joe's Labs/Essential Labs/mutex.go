@@ -1,3 +1,4 @@
+// Package main shows a shared counter protected by a mutex.
 package main
 
 import (
@@ -8,6 +9,7 @@ import (
 var wg sync.WaitGroup
 var total int64
 
+// adds adds 1 to total n times, holding the lock for each update.
 func adds(n int, theLock *sync.Mutex) bool {
 	for i:=0; i< n; i++ {
 		theLock.Lock()
@@ -18,6 +20,7 @@ func adds(n int, theLock *sync.Mutex) bool {
 	return true
 }
 
+// main starts 10 goroutines and prints the final total.
 func main() {
 
 	//theLock will be passed by reference between go routines

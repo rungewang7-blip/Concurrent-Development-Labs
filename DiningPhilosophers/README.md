@@ -28,6 +28,10 @@ Run the tests with `go test`.
 
 Runge Wang (C00304516)
 
+## Documentation
+
+Code documentation: see [DOCS.md](DOCS.md).
+
 ## Source and license
 
 Based on Dr Joseph Kehoe's Dining Philosophers Go template (21 October 2024).

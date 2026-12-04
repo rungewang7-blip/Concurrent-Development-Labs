@@ -1,3 +1,5 @@
+// Package main is the Lab 1 signalling example: the second task waits
+// for a signal from the first task.
 package main
 
 import (
@@ -5,6 +7,7 @@ import (
 	"sync"
 )
 
+// main runs the two tasks joined by a signal channel.
 func main() {
 	// No token means the second goroutine must wait for the signal.
 	signal := make(chan bool, 1)

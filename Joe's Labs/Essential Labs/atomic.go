@@ -1,3 +1,4 @@
+// Package main shows a shared counter updated with atomic operations.
 package main
 
 import (
@@ -9,6 +10,7 @@ import (
 var wg sync.WaitGroup
 
 
+// addsAtomic adds 1 to total n times using an atomic add.
 func addsAtomic(n int, total *atomic.Int64) bool {
 	for i:=0; i< n; i++ {
 		total.Add(1)
@@ -17,6 +19,7 @@ func addsAtomic(n int, total *atomic.Int64) bool {
 	return true
 }
 
+// main starts 10 goroutines and prints the final total.
 func main() {
 
 var total atomic.Int64

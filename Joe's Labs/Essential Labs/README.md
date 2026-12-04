@@ -39,6 +39,10 @@ The examples are based on the materials provided by Dr Joseph Kehoe.
 
 Runge Wang (C00304516)
 
+## Documentation
+
+Code documentation: see [DOCS.md](DOCS.md).
+
 ## License and sources
 
 - `atomic.go`, `mutex.go`, `signalling.go` and `semaphore.go` are Dr Joseph

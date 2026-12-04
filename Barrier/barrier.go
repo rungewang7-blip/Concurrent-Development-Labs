@@ -26,6 +26,9 @@
 
 // CLASSMATES I HELPED:
 // Sean McGrath
+
+// Package main is the Barrier lab: a mutex-protected counter and a
+// semaphore make every goroutine finish Part A before any starts Part B.
 package main
 
 import (
@@ -38,6 +41,9 @@ import (
 )
 
 // Place a barrier in this function --use Mutex's and Semaphores
+//
+// doStuff does Part A, waits at the barrier, then does Part B. The last
+// goroutine to arrive opens the semaphore for the others.
 func doStuff(goNum int, wg *sync.WaitGroup, counter *int,
 	theLock *sync.Mutex, sem *semaphore.Weighted,
 	totalRoutines int, ctx context.Context) bool {
@@ -66,6 +72,8 @@ func doStuff(goNum int, wg *sync.WaitGroup, counter *int,
 	wg.Done()
 	return true
 }
+
+// main closes the barrier, starts the goroutines and waits for them.
 func main() {
 	counter := 0
 	totalRoutines := 10

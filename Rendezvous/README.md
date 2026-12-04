@@ -32,6 +32,10 @@ All goroutines complete Part A before any goroutine starts Part B.
 
 Runge Wang (C00304516)
 
+## Documentation
+
+Code documentation: see [DOCS.md](DOCS.md).
+
 ## License
 
 Modified by Runge Wang (C00304516) from Dr Joseph Kehoe's `rendezvous.go`

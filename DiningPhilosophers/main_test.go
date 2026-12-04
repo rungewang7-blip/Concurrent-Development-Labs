@@ -6,6 +6,7 @@ import (
 	"testing"
 )
 
+// TestForksAreExclusive checks that a fork is never held by two philosophers.
 func TestForksAreExclusive(t *testing.T) {
 	forks := make(map[int]chan bool)
 	for i := 0; i < philCount; i++ {

@@ -1,3 +1,5 @@
+// Package main is the Lab 1 mutual exclusion example: a channel with one
+// token works as a semaphore so only one goroutine changes total at a time.
 package main
 
 import (
@@ -5,6 +7,7 @@ import (
 	"sync"
 )
 
+// main starts 100 goroutines that each add 1000 to a shared counter.
 func main() {
 	const workers = 100
 	const updates = 1000

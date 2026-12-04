@@ -1,3 +1,5 @@
+// Package main is the Lab 1 rendezvous example: A1 and B1 must both
+// finish before A2 or B2 can start.
 package main
 
 import (
@@ -5,6 +7,7 @@ import (
 	"sync"
 )
 
+// main runs the two tasks, each signalling the other before going on.
 func main() {
 	firstArrived := make(chan bool, 1)
 	secondArrived := make(chan bool, 1)

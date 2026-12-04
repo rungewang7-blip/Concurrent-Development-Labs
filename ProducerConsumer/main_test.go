@@ -5,6 +5,7 @@ import (
 	"testing"
 )
 
+// TestEveryEventConsumedOnce checks each event is consumed exactly once.
 func TestEveryEventConsumedOnce(t *testing.T) {
 	const eventCount = 20
 	buffer := make(chan event, 5)

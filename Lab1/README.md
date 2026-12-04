@@ -42,6 +42,10 @@ older submission instructions still apply needs to be checked with the lecturer.
 
 Runge Wang (C00304516)
 
+## Documentation
+
+Code documentation: see [DOCS.md](DOCS.md).
+
 ## License
 
 Written by Runge Wang (C00304516). Licensed under the MIT License; see the

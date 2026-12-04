@@ -34,6 +34,10 @@ The Go lab template also suggests replacing the mutex with an atomic counter.
 
 Runge Wang (C00304516)
 
+## Documentation
+
+Code documentation: see [DOCS.md](DOCS.md).
+
 ## License
 
 This Lab 4 implementation is distributed under the GNU General Public License

@@ -37,6 +37,10 @@ All goroutines complete Part A before any goroutine starts Part B.
 
 Runge Wang (C00304516), based on Dr. Joseph Kehoe's template.
 
+## Documentation
+
+Code documentation: see [DOCS.md](DOCS.md).
+
 ## License
 
 `barrier.go` is based on Dr. Joseph Kehoe's GPL-licensed template and is

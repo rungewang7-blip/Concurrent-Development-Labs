@@ -1,3 +1,4 @@
+// Package main shows two goroutines synchronising through a channel.
 package main
 
 import (
@@ -11,6 +12,7 @@ import (
 
 
 
+// main runs two tasks that meet at an unbuffered channel.
 func main() {
 	var wg sync.WaitGroup
 	barrier := make(chan bool)

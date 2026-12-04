@@ -10,6 +10,8 @@
 // CLASSMATES I HELPED:
 // Sean
 
+// Package main is the Rendezvous lab.
+//
 // This program implements a rendezvous using Go channels.
 // All goroutines must finish Part A before they can start Part B.
 // --------------------------------------------
@@ -22,6 +24,8 @@ import (
 	"time"
 )
 
+// WorkWithRendezvous does Part A, reports to main, waits to be released,
+// then does Part B.
 func WorkWithRendezvous(
 	wg *sync.WaitGroup,
 	Num int,
@@ -47,6 +51,7 @@ func WorkWithRendezvous(
 	return true
 }
 
+// main waits for every goroutine to arrive, then releases them all.
 func main() {
 	var wg sync.WaitGroup
 	threadCount := 5
